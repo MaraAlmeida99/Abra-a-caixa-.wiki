@@ -18,6 +18,8 @@ A caixa irá possuir também um mecanismo luminoso para indicar se a caixa se en
 A aplicação de smartphone, para além de permitir a abertura da caixa, terá também incorporada uma característica que indica o estado da caixa, isto é, se a caixa se encontra aberta ou fechada, tal como o estado do progresso da introdução dos códigos e em caso da introdução incorreta do código, será emitida uma notificação. 
 Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou introduzir o código correto. Após demasiadas tentativas incorretas, só será possível abrir a caixa a partir do smartphone.
 
+![](Images/gantt_melhorado.png)
+
 ### Interligação dos Componentes
 
 No projeto temos três elementos principais de hardware, o Android, Raspberry Pi e Arduino, sendo que todos se encontram ligados à base de dados, sendo o firebase que serve de ponto intermédio entre os três elementos, conseguindo atualizar e consultar a mesma.
