@@ -1,5 +1,18 @@
 # Abra a Caixa
 
+
+- [Abra a Caixa](#abra-a-caixa)
+  * [Descrição do Processo de Desenvolvimento](#descri--o-do-processo-de-desenvolvimento)
+    + [Descrição e Objetivos do Projeto](#descri--o-e-objetivos-do-projeto)
+    + [Timeline Prevista](#timeline-prevista)
+    + [Estado de Desenvolvimento](#estado-de-desenvolvimento)
+  * [Requisitos Funcionais](#requisitos-funcionais)
+  * [Interligação dos Componentes](#interliga--o-dos-componentes)
+  * [**Documentação dos Componentes/módulos e Interações**](#--documenta--o-dos-componentes-m-dulos-e-intera--es--)
+    + [**Protocolos de Comunicação (state machines)**](#--protocolos-de-comunica--o--state-machines---)
+
+
+
 ## Descrição do Processo de Desenvolvimento 
 
 ### Descrição e Objetivos do Projeto 
@@ -14,9 +27,27 @@ Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou intr
 
 ### Estado de Desenvolvimento 
 
-O estado corrente de acordo com o timeline prevista esteve com uma média de duas semanas de atraso. 
+O estado corrente de acordo com o timeline prevista esteve com uma média de duas semanas de atraso. Os atrasos que tivemos foram detetar o input do TFT Touch Shield e transmitir o input detetado pelos sensores ligados aos arduinos ao raspberry pi e ao android pela firebase.
+Tivemos dificuldade em detetar toque com o TFT Touch Shield e ligar os arduinos ao firebase.
+Na parte Android, também surgiram alguns problemas ao tentar realizar a ligação ao firebase.
 
-### Interligação dos Componentes
+**(remodelações efetuados por causa de problemas encontrados;)**
+
+## Requisitos Funcionais 
+
+RF001 - Aplicação móvel: Para que seja possível configurar e visualizar o estado da caixa, é apresentada um aplicação móvel.
+
+RF001.1 - Definir código: A definição do código que permite a abertura da caixa é configurado na aplicação móvel. Este código tem de ser constituído obrigatoriamente por uma combinação de batidas, rotações e um código numérico de 4 dígitos.
+Caso estas condições não verifiquem, será apresentada um mensagem de erro. Também na aplicação é possível visualizar que partes do código já foram introduzidas corretamente.
+
+RF001.2 - Estado caixa: Através da aplicação é possível verificar o estado da caixa, que pode variar entre aberta ou fechada. Aqui é também possível alterar o estado da caixa sem que seja necessária a introdução do código.
+
+RF002 - Código de abertura: É apresentado ao utilizador três formas de input do código que permite a abertura da caixa, um teclado numérico, um touch e um joycestick. Caso o código inserido não esteja correto, a caixa permanece fechada sendo disparada um notificação para o smartphone. Caso o utilizador insira três vezes consecutivas o código errado em menos de 5 minutos, será ativado um alarme sonoro, assim como disparada uma notificação no smartphone. Este sinal sonoro indica que a caixa se encontra bloqueada, só sendo possível desbloqueá-la através do smartphone através da  desativação do alarme e definindo um novo código para a caixa.
+
+RF003 - Funções da caixa: A caixa contém um mecanismo luminoso que indica se a mesma se encontra aberta, (sinal luminoso verde), ou fechada (sinal luminoso vermelho). Contém também, um sinal sonoro, que pode ser ativado de duas formas, a primeira é através da abertura da caixa, através do código ou do smartphone, em que é emitido um sinal sonoro de curta duração. A segunda forma acontece quando é introduzido o código incorreto mais de três vezes seguidas, no espaço de 5 minutos, onde será emitido um sinal sonoro de longa duração, que só poderá ser desativado através do smartphone.
+É ainda disponibilizado ao utilizador um botão que irá permitir que o mesmo possa fechar a caixa quando esta se encontrar aberta.
+
+## Interligação dos Componentes
 
 No projeto temos três elementos principais de hardware, o Android, Raspberry Pi e Arduino, sendo que todos se encontram ligados à base de dados, sendo o firebase que serve de ponto intermédio entre os três elementos, conseguindo atualizar e consultar a mesma.
 
@@ -33,16 +64,8 @@ O elemento de hardware Raspberry Pi, será responsável pelo mecanismo de abertu
 O Arduino, segundo ponto de interação entre o utilizador e a caixa. Através dos seus três sensores, é possível introduzir o código que permite que a caixa se abra.
 
 
-### Requisitos Funcionais 
+## **Documentação dos Componentes/módulos e Interações**
 
-RF001 - Aplicação móvel: Para que seja possível configurar e visualizar o estado da caixa, é apresentada um aplicação móvel.
+### **Protocolos de Comunicação (state machines)**
 
-RF001.1 - Definir código: A definição do código que permite a abertura da caixa é configurado na aplicação móvel. Este código tem de ser constituído obrigatoriamente por uma combinação de batidas, rotações e um código numérico de 4 dígitos.
-Caso estas condições não verifiquem, será apresentada um mensagem de erro. Também na aplicação é possível visualizar que partes do código já foram introduzidas corretamente.
 
-RF001.2 - Estado caixa: Através da aplicação é possível verificar o estado da caixa, que pode variar entre aberta ou fechada. Aqui é também possível alterar o estado da caixa sem que seja necessária a introdução do código.
-
-RF002 - Código de abertura: É apresentado ao utilizador três formas de input do código que permite a abertura da caixa, um teclado numérico, um touch e um joycestick. Caso o código inserido não esteja correto, a caixa permanece fechada sendo disparada um notificação para o smartphone. Caso o utilizador insira três vezes consecutivas o código errado em menos de 5 minutos, será ativado um alarme sonoro, assim como disparada uma notificação no smartphone. Este sinal sonoro indica que a caixa se encontra bloqueada, só sendo possível desbloqueá-la através do smartphone através da  desativação do alarme e definindo um novo código para a caixa.
-
-RF003 - Funções da caixa: A caixa contém um mecanismo luminoso que indica se a mesma se encontra aberta, (sinal luminoso verde), ou fechada (sinal luminoso vermelho). Contém também, um sinal sonoro, que pode ser ativado de duas formas, a primeira é através da abertura da caixa, através do código ou do smartphone, em que é emitido um sinal sonoro de curta duração. A segunda forma acontece quando é introduzido o código incorreto mais de três vezes seguidas, no espaço de 5 minutos, onde será emitido um sinal sonoro de longa duração, que só poderá ser desativado através do smartphone.
-É ainda disponibilizado ao utilizador um botão que irá permitir que o mesmo possa fechar a caixa quando esta se encontrar aberta.
