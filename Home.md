@@ -1,6 +1,5 @@
 # Abra a Caixa
 
-
 - [Abra a Caixa](#abra-a-caixa)
   * [Descrição do Processo de Desenvolvimento](#descri--o-do-processo-de-desenvolvimento)
     + [Descrição e Objetivos do Projeto](#descri--o-e-objetivos-do-projeto)
@@ -29,9 +28,13 @@ Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou intr
 
 O estado corrente de acordo com o timeline prevista esteve com uma média de duas semanas de atraso. Os atrasos que tivemos foram detetar o input do TFT Touch Shield e transmitir o input detetado pelos sensores ligados aos arduinos ao raspberry pi e ao android pela firebase.
 Tivemos dificuldade em detetar toque com o TFT Touch Shield e ligar os arduinos ao firebase.
-Na parte Android, também surgiram alguns problemas ao tentar realizar a ligação ao firebase.
 
 **(remodelações efetuados por causa de problemas encontrados;)**
+
+Na parte Android, também surgiram alguns problemas ao tentar realizar a ligação ao firebase.
+Uma das alterações efetuadas, foi a eliminação do botão que tinha como função fechar a caixa, passando a ser fechada passado um temporizador.
+Não vai ser utilizada a base de dados Firebase entre o arduino e o raspberry pi e passou a ser o arduino a trabalhar com o servo moto em vez de ser o raspberry pi.
+
 
 ## Requisitos Funcionais 
 
@@ -67,5 +70,7 @@ O Arduino, segundo ponto de interação entre o utilizador e a caixa. Através d
 ## **Documentação dos Componentes/módulos e Interações**
 
 ### **Protocolos de Comunicação (state machines)**
+
+## Autores
 
 
