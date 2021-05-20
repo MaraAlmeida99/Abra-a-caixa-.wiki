@@ -1,22 +1,20 @@
 # Abra a Caixa
 
-<p align="center">
- <a href="#objetivo">Descrição do Projeto</a> •
- <a href="#Componentes">Interligação dos Componentes</a> •
- <a href="#ReqF">Requisitos Funcionais</a> •
- <a href="#Setup">Setup</a> • 
- <a href="#Inst">Instalação</a> • 
- <a href="#Configurações Iniciais">Configurações Iniciais</a> • 
- <a href="#Execução">Passos de Execução</a> • 
- <a href="#autor">Autores</a>
-</p>
+## Descrição do Processo de Desenvolvimento 
 
-
-## Descrição do Projeto 
+### Descrição e Objetivos do Projeto 
 O tema escolhido para o projeto da UC Sistemas Embutidos foi “Abra a Caixa”. O objetivo deste projeto, é a construção de um caixa, com um sistema de fecho, que apenas abre após a introdução correta de um certo código, composto por uma combinação de um código numérico com uma sequência de batidas e de rotações, pela ordem de execução definida.  Outro método de abertura de caixa será a partir de uma aplicação para smartphone.
 A caixa irá possuir também um mecanismo luminoso para indicar se a caixa se encontra aberta ou fechada e um mecanismo de som, que será emitido durante a abertura da caixa ou como alarme quando o código é inserido incorretamente vezes consecutivas.
 A aplicação de smartphone, para além de permitir a abertura da caixa, terá também incorporada uma característica que indica o estado da caixa, isto é, se a caixa se encontra aberta ou fechada, tal como o estado do progresso da introdução dos códigos e em caso da introdução incorreta do código, será emitida uma notificação. 
 Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou introduzir o código correto. Após demasiadas tentativas incorretas, só será possível abrir a caixa a partir do smartphone.
+
+### Timeline Prevista 
+
+[[https://github.com/MaraAlmeida99/Abra-a-caixa-/blob/main/Images/gantt_melhorado.png]]
+
+### Estado de Desenvolvimento 
+
+O estado corrente de acordo com o timeline prevista esteve com uma média de duas semanas de atraso. 
 
 ### Interligação dos Componentes
 
