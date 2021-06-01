@@ -86,6 +86,7 @@ Material utilizado para a montagem do projeto:
 - Monitor;
 - Teclado;
 
+
 ### Interligação do Material com os Componentes
 
 ARDUINO 1: O TFT touch shield está conectado ao arduino como shield.
@@ -97,7 +98,7 @@ RASPBERRY PI: Os LED's e o speaker estão embutidos no raspberry pi.
 
 ### Interação dos Componentes:
 
-* Arduino -> Raspberry Pi: Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
+* **Arduino -> Raspberry Pi:** Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
 
 As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 
@@ -107,11 +108,11 @@ As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 
 3. Touch: Sequencia de 5 toques, em que o 5º toque finaliza o input. Há dois tipos de toque que podem ser feitos: Toque longo que é enviado para o raspberry pi como uma mensagem "L" (long), e o toque curto, que é enviado como uma mensagem "S" (short). 
 
-* Raspberry Pi -> Arduino: Do raspberry pi para o arduino podem ser enviados dois tipos de mensagem, Open e Close 
+* **Raspberry Pi -> Arduino:** Do raspberry pi para o arduino podem ser enviados dois tipos de mensagem, Open e Close 
 
 1. Motor: Caso os inputs estejam corretos, o raspberry pi envia uma mensagem de "Open", e é inicializado um temporizador de 15 segundos, que quando atingido, é enviada uma mensagem de "Close" para o arduino para fechar a caixa. 
 
-* Raspberry pi -> Android: As mensagens enviadas do arduino para o raspberry são reencaminhadas para o smartphone, através da base de dados do firebase. O smartphone para atualizar a informaçâo em tempo real consulta o firebase.
+* **Raspberry pi -> Android:** As mensagens enviadas do arduino para o raspberry são reencaminhadas para o smartphone, através da base de dados do firebase. O smartphone para atualizar a informaçâo em tempo real consulta o firebase.
 
 
 ### Protocolos de Comunicação (state machines)
