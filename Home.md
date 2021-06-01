@@ -33,7 +33,7 @@ Tivemos dificuldade em detetar toque com o TFT Touch Shield e ligar os arduinos 
 
 Na parte Android, também surgiram alguns problemas ao tentar realizar a ligação ao firebase.
 Uma das alterações efetuadas, foi a eliminação do botão que tinha como função fechar a caixa, passando a ser fechada passado um temporizador.
-Não vai ser utilizada a base de dados Firebase entre o arduino e o raspberry pi e passou a ser o arduino a trabalhar com o servo moto em vez de ser o raspberry pi.
+Não vai ser utilizada a base de dados Firebase entre o arduino e o raspberry pi, passando a serem ligados diretamente por cabo, e passou a ser o arduino a trabalhar com o servo moto em vez de ser o raspberry pi.
 
 
 ## Requisitos Funcionais 
