@@ -88,10 +88,11 @@ Material utilizado para a montagem do projeto:
 
 ### Interligação do Material com os Componentes
 
- - O Keypad e o joystick estão ligados ao mesmo arduino, o keypad está ligado às entradas digitais 2 à 9, o joystick é alimentado pelo output de 5v do arduino e envia input da posição no eixo do x e do y para as entradas analógicas A0 e A1 respetivamente.
-o TFT touch shield está conectado ao arduino como shield. O motor está ligado ao arduino e recebe o input na entrada digital 11.
+ - O keypad e o joystick estão ligados ao mesmo arduino, o keypad está ligado às entradas digitais 2 à 9, o joystick é alimentado pelo output de 5v do arduino e envia input da posição no eixo do x e do y para as entradas analógicas A0 e A1 respetivamente.
+o TFT touch shield está conectado ao segundo arduino como shield. O motor está ligado ao arduino e recebe o input na entrada digital 11.
  
 - Os LEDs e o speaker estão embutidos no raspberry pi.
+
 
 ### Interação dos Componentes:
 
@@ -118,10 +119,10 @@ Para realizar a comunicação foi utilizada a base de dados do firebase, onde é
 Os tipos de mensagem são:
 
 * Campo "Chave": Código que tem de ser inserido para a abertura da caixa
-- codigo_batidas: código inserido no touch enviado do arduino para o raspberry pi. Ex: "SSSSS"
-- codigo_numerico:  código inserido no keypad enviado do arduino para o raspberry pi. Ex: "123"
-- codigo_rotacoes: Rotações efetuadas no joystick enviado do arduino para o raspberry pi. Ex "LUR"
- -codigo_ordem: ordem pela qual os codigos foram enviados, sendo que, o "1" diz repeito ao codigo das batidas, o "2" é o numerico, e o "3" é o  joystick. Ex "321" 
+    - "código_batidas": código inserido no touch enviado do arduino para o raspberry pi. Ex: "SSSSS"
+    - "codigo_numerico":  código inserido no keypad enviado do arduino para o raspberry pi. Ex: "123"
+    - "codigo_rotacoes": Rotações efetuadas no joystick enviado do arduino para o raspberry pi. Ex "LUR"
+    -codigo_ordem: ordem pela qual os codigos foram enviados, sendo que, o "1" diz repeito ao codigo das batidas, o "2" é o numerico, e o "3" é o  joystick. Ex "321" 
 
 campo codigo: codigo que está a ser submetido em tempo real
 - num_tentativas: numero de tentativas erradas. EX:5
