@@ -65,7 +65,7 @@ O elemento de hardware Raspberry Pi, será responsável pelo mecanismo de abertu
 O Arduino, segundo ponto de interação entre o utilizador e a caixa. Através dos seus três sensores, é possível introduzir o código que permite que a caixa se abra.
 
 
-## **Documentação dos Componentes/módulos e Interações**
+## Documentação dos Componentes/módulos e Interações
  
 Material utilizado para a montagem do projeto:
 
@@ -84,13 +84,14 @@ Material utilizado para a montagem do projeto:
 - Monitor;
 - Teclado;
 
-Interações do material com os componenteS:
+### Interligação do Material com os Componentes
+
  - Keypad e joystick ligados ao mesmo arduino, keypad às entradas digitais \textit{2} à \textit{9}, joystick alimentado pelo output de \textit{5v} do arduino e envia input da posição no eixo do \textit{x} e do \textit{y} para as entradas analógicas \textit{A0} e \textit{A1} respetivamente.
 TFT touch shield conectado ao arduino como shield. O motor está ligado ao arduino e recebe o input na entrada digital 11. 
 
 -  O RPi consegue-se ligar ao firebase e fazer consultas e atualizações. Falta embutir os LEDs e o speaker sendo que a lógica na parte dos LEDs já está feita. 
 
-Interação dos componentes:
+### Interação dos Componentes:
 
 -Arduino to Raspberry Pi: Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
 As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
@@ -109,7 +110,7 @@ raspberry para o smartphone:
 AS mensagens enviados do arduino para o raspberry são reencaminhadas para o smartphone, através da base de dados do firebase. O smartphone para atualizar a informaçâo em tempo real consulta o firebase.
 
 
-### **Protocolos de Comunicação (state machines)**
+### Protocolos de Comunicação (state machines)
 
 tipos de mensagem:
 
