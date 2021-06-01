@@ -88,10 +88,10 @@ Material utilizado para a montagem do projeto:
 
 ### Interligação do Material com os Componentes
 
- - O keypad e o joystick estão ligados ao mesmo arduino, o keypad está ligado às entradas digitais 2 à 9, o joystick é alimentado pelo output de 5v do arduino e envia input da posição no eixo do x e do y para as entradas analógicas A0 e A1 respetivamente.
-o TFT touch shield está conectado ao segundo arduino como shield. O motor está ligado ao arduino e recebe o input na entrada digital 11.
- 
-- Os LEDs e o speaker estão embutidos no raspberry pi.
+ARDUINO 1: O TFT touch shield está conectado ao arduino como shield.
+ARDUINO 2: O keypad e o joystick estão ligados ao mesmo arduino, o keypad está ligado às entradas digitais 2 à 9, o joystick é alimentado pelo output de 5v do arduino e envia input da posição no eixo do x e do y para as entradas analógicas A0 e A1 respetivamente. O motor está ligado ao arduino e recebe o input na entrada digital 11.
+
+RASPBERRY PI: Os LED's e o speaker estão embutidos no raspberry pi.
 
 
 ### Interação dos Componentes:
