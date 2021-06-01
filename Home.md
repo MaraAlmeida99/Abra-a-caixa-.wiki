@@ -131,7 +131,7 @@ Os tipos de mensagem são:
     - "num_tentativas": Número de tentativas erradas. Ex:5
     - "partes_corretas": Parte do input correto até ao momento. Ex:32
 
-* Campo "estado": Estado da caixa, aberto ("Aberto") ou fechado ("Fechado". 
+* Campo "Estado": Estado da caixa, aberto ("Aberto") ou fechado ("Fechado". 
 
 ## Autores
 
