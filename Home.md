@@ -67,6 +67,8 @@ O Arduino, segundo ponto de interação entre o utilizador e a caixa. Através d
 
 
 ## **Documentação dos Componentes/módulos e Interações**
+ 
+Material utilizado para a montagem do projeto:
 
 - 2 arduinos uno r3;
 - Keypad;
