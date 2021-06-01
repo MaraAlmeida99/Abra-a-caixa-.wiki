@@ -20,6 +20,7 @@ A caixa irá possuir também um mecanismo luminoso para indicar se a caixa se en
 A aplicação de smartphone, para além de permitir a abertura da caixa, terá também incorporada uma característica que indica o estado da caixa, isto é, se a caixa se encontra aberta ou fechada, tal como o estado do progresso da introdução dos códigos e em caso da introdução incorreta do código, será emitida uma notificação. 
 Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou introduzir o código correto. Após demasiadas tentativas incorretas, só será possível abrir a caixa a partir do smartphone.
 
+
 ### Timeline Prevista 
 
 [[https://github.com/MaraAlmeida99/Abra-a-caixa-/blob/main/Images/gantt_melhorado.png]]
@@ -68,6 +69,48 @@ O Arduino, segundo ponto de interação entre o utilizador e a caixa. Através d
 
 
 ## **Documentação dos Componentes/módulos e Interações**
+
+- 2 arduinos uno r3;
+- Keypad;
+- Tinkerkit Joystick;
+- Resistive TFT Touch Shield;
+- Servo motor;
+- 15 cabos macho-macho;
+- 2 cabos USB para arduinos;
+- Raspberry Pi Model B+;
+- 2 LED's (1 vermelho +  1verde);
+- 1 breadbord;
+- Smartphone;
+- Rato;
+- Monitor;
+- Teclado;
+
+Interações do material com os componenteS:
+ - Keypad e joystick ligados ao mesmo arduino, keypad às entradas digitais \textit{2} à \textit{9}, joystick alimentado pelo output de \textit{5v} do arduino e envia input da posição no eixo do \textit{x} e do \textit{y} para as entradas analógicas \textit{A0} e \textit{A1} respetivamente.
+TFT touch shield conectado ao arduino como shield. O motor está ligado ao arduino e recebe o input na entrada digital 11. 
+
+-  O RPi consegue-se ligar ao firebase e fazer consultas e atualizações. Falta embutir os LEDs e o speaker sendo que a lógica na parte dos LEDs já está feita. 
+
+Interação dos componentes:
+
+-Arduino to Raspberry Pi: Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
+As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
+
+->keypad: Envia a sequencia do código efetuada até ao cardinal que serve para submeter. 
+
+->joystick: conforme os movimentos efetuados, envia um U(se movimento for feito para cima-up), envia R(se movimento for feito para a direita), envia L(se movimento for feito para a esquerda), envia D(se movimento for feito para baixo), a mensagem é enviada quando o ponteiro do joystick for largado e volte para o centro. 
+
+->Touch: sequiencia de 5 toques, em que o 5º toque finaliza o input. E há dois tipos de toque que podem ser feitos, toque longo é enviado para o raspberry como uma mensagem (L) , e o toque curto , envia um S(short). 
+
+Raspberry Pi para Arduino: dois tipos de mensagem (open, close) 
+
+->motor: caso os inputs estejam corretos, o raspberry envia uma mensagem de open, e é inicializado um temporizador de 15segundos, que quando atingido, é enviada uma mensagem de close para o arduino para fechar a caixa. 
+
+raspberry para o smartphone: 
+
+
+
+
 
 ### **Protocolos de Comunicação (state machines)**
 
