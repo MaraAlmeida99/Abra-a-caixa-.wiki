@@ -107,12 +107,26 @@ Raspberry Pi para Arduino: dois tipos de mensagem (open, close)
 ->motor: caso os inputs estejam corretos, o raspberry envia uma mensagem de open, e é inicializado um temporizador de 15segundos, que quando atingido, é enviada uma mensagem de close para o arduino para fechar a caixa. 
 
 raspberry para o smartphone: 
-
-
-
+AS mensagens enviados do arduino para o raspberry são reencaminhadas para o smartphone, através da base de dados do firebase. O smartphone para atualizar a informaçâo em tempo real consulta o firebase.
 
 
 ### **Protocolos de Comunicação (state machines)**
+
+tipos de mensagem:
+
+Campo chave: codigo que tem de ser inserido para a abertura da caixa
+- codigo_batidas: código inserido no touch enviado do arduino para o raspberry pi. Ex: "SSSSS"
+- codigo_numerico:  código inserido no keypad enviado do arduino para o raspberry pi. Ex: "123"
+- codigo_rotacoes: Rotações efetuadas no joystick enviado do arduino para o raspberry pi. Ex "LUR"
+ -codigo_ordem: ordem pela qual os codigos foram enviados, sendo que, o "1" diz repeito ao codigo das batidas, o "2" é o numerico, e o "3" é o  joystick. Ex "321" 
+
+campo codigo: codigo que está a ser submetido em tempo real
+- num_tentativas: numero de tentativas erradas. EX:5
+-partes_corretas: Parte do input correto até ao momento. EX:32
+
+campo estado: estado da caixa , aberto ("Aberto") ou fechado ("Fechado". 
+
+campo message: 
 
 ## Autores
 
