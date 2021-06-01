@@ -30,8 +30,6 @@ Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou intr
 O estado corrente de acordo com o timeline prevista esteve com uma média de duas semanas de atraso. Os atrasos que tivemos foram detetar o input do TFT Touch Shield e transmitir o input detetado pelos sensores ligados aos arduinos ao raspberry pi e ao android pela firebase.
 Tivemos dificuldade em detetar toque com o TFT Touch Shield e ligar os arduinos ao firebase.
 
-**(remodelações efetuados por causa de problemas encontrados;)**
-
 Na parte Android, também surgiram alguns problemas ao tentar realizar a ligação ao firebase.
 Uma das alterações efetuadas, foi a eliminação do botão que tinha como função fechar a caixa, passando a ser fechada passado um temporizador.
 Não vai ser utilizada a base de dados Firebase entre o arduino e o raspberry pi, passando a serem ligados diretamente por cabo, e passou a ser o arduino a trabalhar com o servo moto em vez de ser o raspberry pi.
@@ -53,7 +51,7 @@ RF003 - Funções da caixa: A caixa contém um mecanismo luminoso que indica se 
 
 ## Interligação dos Componentes
 
-No projeto temos três elementos principais de hardware, o Android, Raspberry Pi e Arduino, sendo que todos se encontram ligados à base de dados, sendo o firebase que serve de ponto intermédio entre os três elementos, conseguindo atualizar e consultar a mesma.
+No projeto temos três elementos principais de hardware, o Android, Raspberry Pi e Arduino. Utilizamos também uma base de dados (Firebase), sendo que o firebase serve de ponto intermédio entre o raspberry pi e o android, e é atualizada pelo raspberry pi e consultada pelo android.   
 
 1. Android 
 
