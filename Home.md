@@ -29,10 +29,10 @@ Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou intr
 
 O estado corrente de acordo com o timeline prevista esteve com uma média de duas semanas de atraso. Os atrasos que tivemos foram detetar o input do TFT Touch Shield e transmitir o input detetado pelos sensores ligados aos arduinos ao raspberry pi e ao android pela firebase.
 Tivemos dificuldade em detetar toque com o TFT Touch Shield e ligar os arduinos ao firebase.
-
 Na parte Android, também surgiram alguns problemas ao tentar realizar a ligação ao firebase.
+
 Uma das alterações efetuadas, foi a eliminação do botão que tinha como função fechar a caixa, passando a ser fechada passado um temporizador.
-Não vai ser utilizada a base de dados Firebase entre o arduino e o raspberry pi, passando a serem ligados diretamente por cabo, e passou a ser o arduino a trabalhar com o servo moto em vez de ser o raspberry pi.
+Não vai ser utilizada base de dados entre o arduino e o raspberry pi, passando a ser ligados diretamente por cabo, e passou a ser o arduino a trabalhar com o servo moto em vez do raspberry pi.
 
 
 ## Requisitos Funcionais 
@@ -47,11 +47,10 @@ RF001.2 - Estado caixa: Através da aplicação é possível verificar o estado 
 RF002 - Código de abertura: É apresentado ao utilizador três formas de input do código que permite a abertura da caixa, um teclado numérico, um touch e um joycestick. Caso o código inserido não esteja correto, a caixa permanece fechada sendo disparada um notificação para o smartphone. Caso o utilizador insira três vezes consecutivas o código errado em menos de 5 minutos, será ativado um alarme sonoro, assim como disparada uma notificação no smartphone. Este sinal sonoro indica que a caixa se encontra bloqueada, só sendo possível desbloqueá-la através do smartphone através da  desativação do alarme e definindo um novo código para a caixa.
 
 RF003 - Funções da caixa: A caixa contém um mecanismo luminoso que indica se a mesma se encontra aberta, (sinal luminoso verde), ou fechada (sinal luminoso vermelho). Contém também, um sinal sonoro, que pode ser ativado de duas formas, a primeira é através da abertura da caixa, através do código ou do smartphone, em que é emitido um sinal sonoro de curta duração. A segunda forma acontece quando é introduzido o código incorreto mais de três vezes seguidas, no espaço de 5 minutos, onde será emitido um sinal sonoro de longa duração, que só poderá ser desativado através do smartphone.
-É ainda disponibilizado ao utilizador um botão que irá permitir que o mesmo possa fechar a caixa quando esta se encontrar aberta.
 
 ## Interligação dos Componentes
 
-No projeto temos três elementos principais de hardware, o Android, Raspberry Pi e Arduino. Utilizamos também uma base de dados (Firebase), sendo que o firebase serve de ponto intermédio entre o raspberry pi e o android, e é atualizada pelo raspberry pi e consultada pelo android.   
+No projeto temos três elementos principais de hardware, o Android, Raspberry Pi e Arduino. Utilizamos também uma base de dados, o Firebase, que serve de ponto intermédio entre o raspberry pi e o android, e é atualizada pelo raspberry pi e consultada pelo android.   
 
 1. Android 
 
