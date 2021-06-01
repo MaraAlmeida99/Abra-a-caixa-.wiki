@@ -121,20 +121,24 @@ Para realizar a comunicação foi utilizada a base de dados do firebase, onde é
 
 Os tipos de mensagem são:
 
-* Campo "Chave": Código que tem de ser inserido para a abertura da caixa
-    - "código_batidas": código inserido no touch enviado do arduino para o raspberry pi. Ex: "SSSSS"
-    - "codigo_numerico":  código inserido no keypad enviado do arduino para o raspberry pi. Ex: "123"
+* Campo "Chave": Código que tem de ser inserido para a abertura da caixa.
+    - "codigo_batidas": Código inserido no touch enviado do arduino para o raspberry pi. Ex: "SSSSS"
+    - "codigo_numerico": Código inserido no keypad enviado do arduino para o raspberry pi. Ex: "123"
     - "codigo_rotacoes": Rotações efetuadas no joystick enviado do arduino para o raspberry pi. Ex "LUR"
-    -codigo_ordem: ordem pela qual os codigos foram enviados, sendo que, o "1" diz repeito ao codigo das batidas, o "2" é o numerico, e o "3" é o  joystick. Ex "321" 
+    - "codigo_ordem": Ordem pela qual os códigos foram enviados, sendo que, o "1" diz respeito ao cópdigo das batidas, o "2" é o númerico, e o "3" é o  joystick. Ex "321" 
 
-campo codigo: codigo que está a ser submetido em tempo real
-- num_tentativas: numero de tentativas erradas. EX:5
--partes_corretas: Parte do input correto até ao momento. EX:32
+* Campo "Codigo": Código que está a ser submetido em tempo real
+    - "num_tentativas": Número de tentativas erradas. Ex:5
+    - "partes_corretas": Parte do input correto até ao momento. Ex:32
 
-campo estado: estado da caixa , aberto ("Aberto") ou fechado ("Fechado". 
-
-campo message: 
+* Campo "estado": Estado da caixa, aberto ("Aberto") ou fechado ("Fechado". 
 
 ## Autores
+
+Este trabalho foi realizado por:
+
+
+
+
 
 
