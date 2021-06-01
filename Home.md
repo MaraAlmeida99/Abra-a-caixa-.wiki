@@ -7,9 +7,11 @@
     + [Estado de Desenvolvimento](#estado-de-desenvolvimento)
   * [Requisitos Funcionais](#requisitos-funcionais)
   * [Interligação dos Componentes](#interliga--o-dos-componentes)
-  * [**Documentação dos Componentes/módulos e Interações**](#--documenta--o-dos-componentes-m-dulos-e-intera--es--)
-    + [**Protocolos de Comunicação (state machines)**](#--protocolos-de-comunica--o--state-machines---)
-
+  * [Documentação dos Componentes/módulos e Interações](#documenta--o-dos-componentes-m-dulos-e-intera--es)
+    + [Interligação do Material com os Componentes](#interliga--o-do-material-com-os-componentes)
+    + [Interação dos Componentes:](#intera--o-dos-componentes-)
+    + [Protocolos de Comunicação (state machines)](#protocolos-de-comunica--o--state-machines-)
+  * [Autores](#autores)
 
 
 ## Descrição do Processo de Desenvolvimento 
