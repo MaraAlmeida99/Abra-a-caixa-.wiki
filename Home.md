@@ -88,35 +88,36 @@ Material utilizado para a montagem do projeto:
 
 ### Interligação do Material com os Componentes
 
- - Keypad e joystick ligados ao mesmo arduino, keypad às entradas digitais \textit{2} à \textit{9}, joystick alimentado pelo output de \textit{5v} do arduino e envia input da posição no eixo do \textit{x} e do \textit{y} para as entradas analógicas \textit{A0} e \textit{A1} respetivamente.
-TFT touch shield conectado ao arduino como shield. O motor está ligado ao arduino e recebe o input na entrada digital 11. 
-
--  O RPi consegue-se ligar ao firebase e fazer consultas e atualizações. Falta embutir os LEDs e o speaker sendo que a lógica na parte dos LEDs já está feita. 
+ - O Keypad e o joystick estão ligados ao mesmo arduino, o keypad está ligado às entradas digitais 2 à 9, o joystick é alimentado pelo output de 5v do arduino e envia input da posição no eixo do x e do y para as entradas analógicas A0 e A1 respetivamente.
+o TFT touch shield está conectado ao arduino como shield. O motor está ligado ao arduino e recebe o input na entrada digital 11.
+ 
+- Os LEDs e o speaker estão embutidos no raspberry pi.
 
 ### Interação dos Componentes:
 
--Arduino to Raspberry Pi: Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
+* Arduino -> Raspberry Pi: Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
 As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 
-->keypad: Envia a sequencia do código efetuada até ao cardinal que serve para submeter. 
+1. Keypad: Envia a sequencia do código efetuada, seguida pelo cardinal que serve para submeter. 
 
-->joystick: conforme os movimentos efetuados, envia um U(se movimento for feito para cima-up), envia R(se movimento for feito para a direita), envia L(se movimento for feito para a esquerda), envia D(se movimento for feito para baixo), a mensagem é enviada quando o ponteiro do joystick for largado e volte para o centro. 
+2. Joystick: Conforme os movimentos efetuados, envia um "U" (se o movimento for feito para cima), envia um "R" (se o movimento for feito para a direita), envia um "L" (se movimento for feito para a esquerda) e envia "D" (se movimento for feito para baixo). A mensagem é enviada quando o ponteiro do joystick é largado e volta para o centro. 
 
-->Touch: sequiencia de 5 toques, em que o 5º toque finaliza o input. E há dois tipos de toque que podem ser feitos, toque longo é enviado para o raspberry como uma mensagem (L) , e o toque curto , envia um S(short). 
+3. Touch: Sequencia de 5 toques, em que o 5º toque finaliza o input. Há dois tipos de toque que podem ser feitos: Toque longo que é enviado para o raspberry pi como uma mensagem "L" (long), e o toque curto, que é enviado como uma mensagem "S" (short). 
 
-Raspberry Pi para Arduino: dois tipos de mensagem (open, close) 
+* Raspberry Pi -> Arduino: Do raspberry pi para o arduino podem ser enviados dois tipos de mensagem, Open e Close 
 
-->motor: caso os inputs estejam corretos, o raspberry envia uma mensagem de open, e é inicializado um temporizador de 15segundos, que quando atingido, é enviada uma mensagem de close para o arduino para fechar a caixa. 
+1. Motor: Caso os inputs estejam corretos, o raspberry pi envia uma mensagem de "Open", e é inicializado um temporizador de 15 segundos, que quando atingido, é enviada uma mensagem de "Close" para o arduino para fechar a caixa. 
 
-raspberry para o smartphone: 
-AS mensagens enviados do arduino para o raspberry são reencaminhadas para o smartphone, através da base de dados do firebase. O smartphone para atualizar a informaçâo em tempo real consulta o firebase.
+* Raspberry pi -> Android: As mensagens enviadas do arduino para o raspberry são reencaminhadas para o smartphone, através da base de dados do firebase. O smartphone para atualizar a informaçâo em tempo real consulta o firebase.
 
 
 ### Protocolos de Comunicação (state machines)
 
-tipos de mensagem:
+Para realizar a comunicação foi utilizada a base de dados do firebase, onde é guardada a informação consoante o tipo de mensagem.
 
-Campo chave: codigo que tem de ser inserido para a abertura da caixa
+Os tipos de mensagem são:
+
+* Campo "Chave": Código que tem de ser inserido para a abertura da caixa
 - codigo_batidas: código inserido no touch enviado do arduino para o raspberry pi. Ex: "SSSSS"
 - codigo_numerico:  código inserido no keypad enviado do arduino para o raspberry pi. Ex: "123"
 - codigo_rotacoes: Rotações efetuadas no joystick enviado do arduino para o raspberry pi. Ex "LUR"
