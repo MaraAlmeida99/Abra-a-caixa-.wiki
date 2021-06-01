@@ -89,6 +89,7 @@ Material utilizado para a montagem do projeto:
 ### Interligação do Material com os Componentes
 
 ARDUINO 1: O TFT touch shield está conectado ao arduino como shield.
+
 ARDUINO 2: O keypad e o joystick estão ligados ao mesmo arduino, o keypad está ligado às entradas digitais 2 à 9, o joystick é alimentado pelo output de 5v do arduino e envia input da posição no eixo do x e do y para as entradas analógicas A0 e A1 respetivamente. O motor está ligado ao arduino e recebe o input na entrada digital 11.
 
 RASPBERRY PI: Os LED's e o speaker estão embutidos no raspberry pi.
@@ -97,9 +98,10 @@ RASPBERRY PI: Os LED's e o speaker estão embutidos no raspberry pi.
 ### Interação dos Componentes:
 
 * Arduino -> Raspberry Pi: Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
+
 As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 
-1. Keypad: Envia a sequencia do código efetuada, seguida pelo cardinal que serve para submeter. 
+1. Keypad: Envia a sequencia do código efetuado, seguida pelo cardinal que serve para submeter. 
 
 2. Joystick: Conforme os movimentos efetuados, envia um "U" (se o movimento for feito para cima), envia um "R" (se o movimento for feito para a direita), envia um "L" (se movimento for feito para a esquerda) e envia "D" (se movimento for feito para baixo). A mensagem é enviada quando o ponteiro do joystick é largado e volta para o centro. 
 
