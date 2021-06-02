@@ -137,9 +137,13 @@ Os tipos de informação estão divididos por 3 campos diferentes:
 ## Autores (grupo 12)
 
 Este trabalho foi realizado por:
-João Carvalho up
+
+João Carvalho up~
+
 Mara Almeida up201707433
+
 Patrícia Machado up
+
 Sílvia Maia up
 
 
