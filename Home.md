@@ -129,8 +129,8 @@ Os tipos de informação estão divididos por 3 campos diferentes:
     - "codigo_ordem": ordem pela qual os códigos foram enviados, sendo que, o "1" diz respeito ao código das batidas, o "2" é o númerico, e o "3" é o  joystick. Ex "321" 
 
 * Campo "codigo": código que está a ser submetido em tempo real
-    - "num_tentativas": Número de tentativas erradas. Ex:5
-    - "partes_corretas": Parte do input correto até ao momento. Ex:32
+    - "num_tentativas": número de tentativas erradas. Ex:5
+    - "partes_corretas": parte do input correto até ao momento. Ex:32
 
 * Campo "estado": Estado da caixa, aberto ("Aberto") ou fechado ("Fechado"). 
 
