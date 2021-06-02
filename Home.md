@@ -30,7 +30,7 @@ Para desativar o alarme, o utilizador terá que ter acesso ao smartphone ou intr
 ### Estado de Desenvolvimento 
 
 O estado corrente de acordo com o timeline prevista esteve com uma média de duas semanas de atraso. Os atrasos que tivemos foram detetar o input do TFT Touch Shield e transmitir o input detetado pelos sensores ligados aos arduinos ao raspberry pi e ao android pela firebase.
-Tivemos dificuldade em detetar toque com o TFT Touch Shield e ligar os arduinos ao firebase.
+Tivemos dificuldade em detetar toque com o TFT Touch Shield e ligar os arduínos ao firebase.
 Na parte Android, também surgiram alguns problemas ao tentar realizar a ligação ao firebase.
 
 Uma das alterações efetuadas, foi a eliminação do botão que tinha como função fechar a caixa, passando a ser fechada passado um temporizador.
@@ -98,17 +98,17 @@ RASPBERRY PI: Os LED's e o speaker estão embutidos no raspberry pi.
 
 ### Interação dos Componentes:
 
-* **Arduino -> Raspberry Pi:** Estes dois componentes estão ligados por cabo como foi dito anteriormente. 
+* **Arduino -> Raspberry Pi:** Estes dois componentes estão ligados diretamente por cabo como foi dito anteriormente. 
 
 As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 
-1. Keypad: Envia a sequencia do código efetuado, seguida pelo cardinal que serve para submeter. 
+1. Keypad: Envia a sequencia do código efetuado, seguindo de um cardinal ("#") que serve para submeter. 
 
 2. Joystick: Conforme os movimentos efetuados, envia um "U" (se o movimento for feito para cima), envia um "R" (se o movimento for feito para a direita), envia um "L" (se movimento for feito para a esquerda) e envia "D" (se movimento for feito para baixo). A mensagem é enviada quando o ponteiro do joystick é largado e volta para o centro. 
 
 3. Touch: Sequencia de 5 toques, em que o 5º toque finaliza o input. Há dois tipos de toque que podem ser feitos: Toque longo que é enviado para o raspberry pi como uma mensagem "L" (long), e o toque curto, que é enviado como uma mensagem "S" (short). 
 
-* **Raspberry Pi -> Arduino:** Do raspberry pi para o arduino podem ser enviados dois tipos de mensagem, Open e Close 
+* **Raspberry Pi -> Arduino:** Do raspberry pi para o arduino podem ser enviados dois tipos de mensagem, Open e Close.
 
 1. Motor: Caso os inputs estejam corretos, o raspberry pi envia uma mensagem de "Open", e é inicializado um temporizador de 15 segundos, que quando atingido, é enviada uma mensagem de "Close" para o arduino para fechar a caixa. 
 
@@ -118,24 +118,29 @@ As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 ### Protocolos de Comunicação (state machines)
 
 Para realizar a comunicação foi utilizada a base de dados do firebase, onde é guardada a informação consoante o tipo de mensagem.
+Esta informação é atualizada pelo raspberry pi e consultada pelo android para atualizar o estado da caixa atual. 
 
-Os tipos de mensagem são:
+Os tipos de informação estão divididos por 3 campos diferentes:
 
-* Campo "Chave": Código que tem de ser inserido para a abertura da caixa.
-    - "codigo_batidas": Código inserido no touch enviado do arduino para o raspberry pi. Ex: "SSSSS"
-    - "codigo_numerico": Código inserido no keypad enviado do arduino para o raspberry pi. Ex: "123"
-    - "codigo_rotacoes": Rotações efetuadas no joystick enviado do arduino para o raspberry pi. Ex "LUR"
-    - "codigo_ordem": Ordem pela qual os códigos foram enviados, sendo que, o "1" diz respeito ao cópdigo das batidas, o "2" é o númerico, e o "3" é o  joystick. Ex "321" 
+* Campo "chave": guarda 4 códigos que tem de ser inseridos para a abertura da caixa.
+    - "codigo_batidas": código inserido no touch e enviado do arduino para o raspberry pi. Ex: "SSSSS"
+    - "codigo_numerico": código inserido no keypad e enviado do arduino para o raspberry pi. Ex: "123"
+    - "codigo_rotacoes": rotações efetuadas no joystick e enviado do arduino para o raspberry pi. Ex "LUR"
+    - "codigo_ordem": ordem pela qual os códigos foram enviados, sendo que, o "1" diz respeito ao código das batidas, o "2" é o númerico, e o "3" é o  joystick. Ex "321" 
 
-* Campo "Codigo": Código que está a ser submetido em tempo real
+* Campo "codigo": código que está a ser submetido em tempo real
     - "num_tentativas": Número de tentativas erradas. Ex:5
     - "partes_corretas": Parte do input correto até ao momento. Ex:32
 
-* Campo "Estado": Estado da caixa, aberto ("Aberto") ou fechado ("Fechado". 
+* Campo "estado": Estado da caixa, aberto ("Aberto") ou fechado ("Fechado"). 
 
-## Autores
+## Autores (grupo 12)
 
 Este trabalho foi realizado por:
+João Carvalho up
+Mara Almeida up201707433
+Patrícia Machado up
+Sílvia Maia up
 
 
 
