@@ -1,4 +1,4 @@
-# Abra a Caixa
+### # Abra a Caixa
 
 - [Abra a Caixa](#abra-a-caixa)
   * [Descrição do Processo de Desenvolvimento](#descri--o-do-processo-de-desenvolvimento)
@@ -94,7 +94,6 @@ ARDUINO 1: O TFT touch shield está conectado ao arduino como shield.
 ARDUINO 2: O keypad e o joystick estão ligados ao mesmo arduino, o keypad está ligado às entradas digitais 2 à 9, o joystick é alimentado pelo output de 5v do arduino e envia input da posição no eixo do x e do y para as entradas analógicas A0 e A1 respetivamente. O motor está ligado ao arduino e recebe o input na entrada digital 11.
 
 RASPBERRY PI: Os LED's e o speaker estão embutidos no raspberry pi.
-
 
 ### Interação dos Componentes:
 
