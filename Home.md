@@ -138,13 +138,13 @@ Os tipos de informação estão divididos por 3 campos diferentes:
 
 Este trabalho foi realizado por:
 
-João Carvalho up~
+João Carvalho up201704463
 
 Mara Almeida up201707433
 
-Patrícia Machado up
+Patrícia Machado up201605209
 
-Sílvia Maia up
+Sílvia Maia up201605209
 
 
 
