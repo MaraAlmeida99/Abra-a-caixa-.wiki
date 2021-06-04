@@ -136,7 +136,7 @@ Os tipos de informação estão divididos por 3 campos diferentes:
 
 ## Autores (grupo 12)
 
-Este trabalho foi realizado por:
+Este projeto foi realizado no âmbito da disciplina de Sistemas Embutidos e foi realizado por:
 
 João Carvalho up201704463
 
