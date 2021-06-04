@@ -119,7 +119,7 @@ As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 Para realizar a comunicação foi utilizada a base de dados do firebase, onde é guardada a informação consoante o tipo de mensagem.
 Esta informação é atualizada pelo raspberry pi e consultada pelo android para atualizar o estado da caixa atual. 
 
-Os tipos de informação estão divididos por 3 campos diferentes:
+Os tipos de informação estão divididos por 4 campos diferentes:
 
 * Campo "chave": guarda 4 códigos que tem de ser inseridos para a abertura da caixa.
     - "codigo_batidas": código inserido no touch e enviado do arduino para o raspberry pi. Ex: "SSSSS"
@@ -131,7 +131,9 @@ Os tipos de informação estão divididos por 3 campos diferentes:
     - "num_tentativas": número de tentativas erradas. Ex:5
     - "partes_corretas": parte do input correto até ao momento. Ex:32
 
-* Campo "estado": Estado da caixa, aberto ("Aberto") ou fechado ("Fechado"). 
+* Campo "estado": estado da caixa, aberto ("Aberto") ou fechado ("Fechado"). 
+
+*Campo "som": indicação se o som do alarme está a tocar ("True") ou se não está a tocar ("False").
 
 ## Autores (grupo 12)
 
