@@ -133,7 +133,7 @@ Os tipos de informação estão divididos por 4 campos diferentes:
 
 * Campo "estado": estado da caixa, aberto ("Aberto") ou fechado ("Fechado"). 
 
-*Campo "som": indicação se o som do alarme está a tocar ("True") ou se não está a tocar ("False").
+* Campo "som": indicação se o som do alarme está a tocar ("True") ou se não está a tocar ("False").
 
 ## Autores (grupo 12)
 
