@@ -1,17 +1,17 @@
-### # Abra a Caixa
+# Abra a Caixa
 
-- [Abra a Caixa](#abra-a-caixa)
-  * [Descrição do Processo de Desenvolvimento](#descri--o-do-processo-de-desenvolvimento)
-    + [Descrição e Objetivos do Projeto](#descri--o-e-objetivos-do-projeto)
-    + [Timeline Prevista](#timeline-prevista)
-    + [Estado de Desenvolvimento](#estado-de-desenvolvimento)
-  * [Requisitos Funcionais](#requisitos-funcionais)
+- [Descrição do Processo de Desenvolvimento](#descri--o-do-processo-de-desenvolvimento)
+  * [Descrição e Objetivos do Projeto](#descri--o-e-objetivos-do-projeto)
+  * [Timeline Prevista](#timeline-prevista)
+  * [Estado de Desenvolvimento](#estado-de-desenvolvimento)
+- [Requisitos Funcionais](#requisitos-funcionais)
+- [Diagrama de Componentes de Hardware e Software](#diagrama-de-componentes-de-hardware-e-software)
   * [Interligação dos Componentes](#interliga--o-dos-componentes)
-  * [Documentação dos Componentes/módulos e Interações](#documenta--o-dos-componentes-m-dulos-e-intera--es)
-    + [Interligação do Material com os Componentes](#interliga--o-do-material-com-os-componentes)
-    + [Interação dos Componentes:](#intera--o-dos-componentes-)
-    + [Protocolos de Comunicação (state machines)](#protocolos-de-comunica--o--state-machines-)
-  * [Autores](#autores)
+- [Documentação dos Componentes/módulos e Interações](#documenta--o-dos-componentes-m-dulos-e-intera--es)
+  * [Interligação do Material com os Componentes](#interliga--o-do-material-com-os-componentes)
+  * [Interação dos Componentes:](#intera--o-dos-componentes-)
+  * [Protocolos de Comunicação (state machines)](#protocolos-de-comunica--o--state-machines-)
+- [Autores (grupo 12)](#autores--grupo-12-)
 
 
 ## Descrição do Processo de Desenvolvimento 
@@ -51,7 +51,15 @@ RF002 - Código de abertura: É apresentado ao utilizador três formas de input 
 
 RF003 - Funções da caixa: A caixa contém um mecanismo luminoso que indica se a mesma se encontra aberta, (sinal luminoso verde), ou fechada (sinal luminoso vermelho). Contém também, um sinal sonoro, que pode ser ativado de duas formas, a primeira é através da abertura da caixa, através do código ou do smartphone, em que é emitido um sinal sonoro de curta duração. A segunda forma acontece quando é introduzido o código incorreto mais de três vezes seguidas, no espaço de 5 minutos, onde será emitido um sinal sonoro de longa duração, que só poderá ser desativado através do smartphone.
 
-## Interligação dos Componentes
+
+## Diagrama de Componentes de Hardware e Software
+
+Com este diagrama pretendemos representar os componentes de hardware, software e algumas das API's (Application Programming Interface)
+
+[[https://github.com/MaraAlmeida99/Abra-a-caixa-/blob/main/Images/DiagramaComponentes.png]]
+
+
+### Interligação dos Componentes
 
 No projeto temos três elementos principais de hardware, o Android, Raspberry Pi e Arduino. Utilizamos também uma base de dados, o Firebase, que serve de ponto intermédio entre o raspberry pi e o android, e é atualizada pelo raspberry pi e consultada pelo android.   
 
