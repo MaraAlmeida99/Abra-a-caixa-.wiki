@@ -110,7 +110,7 @@ RASPBERRY PI: Os LED's e o speaker estão embutidos no raspberry pi. Jumper do l
 
 As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 
-1. Keypad: Envia a sequencia do código efetuado, seguindo de um cardinal ("#") que serve para submeter. 
+1. Keypad: Envia a sequencia do código efetuado, seguindo de um cardinal ("#") que serve para submeter. Mensagem "close" quando se carrega no "C" do keypad. 
 
 2. Joystick: Conforme os movimentos efetuados, envia um "U" (se o movimento for feito para cima), envia um "R" (se o movimento for feito para a direita), envia um "L" (se movimento for feito para a esquerda) e envia "D" (se movimento for feito para baixo). A mensagem é enviada quando o ponteiro do joystick é largado e volta para o centro. 
 
@@ -118,7 +118,7 @@ As mensagens enviadas do arduino para o raspberry pi podem ser de 3 tipos:
 
 * **Raspberry Pi -> Arduino:** Do raspberry pi para o arduino podem ser enviados dois tipos de mensagem, Open e Close.
 
-1. Motor: Caso os inputs estejam corretos, o raspberry pi envia uma mensagem de "Open", e é inicializado um temporizador de 15 segundos, que quando atingido, é enviada uma mensagem de "Close" para o arduino para fechar a caixa. 
+1. Motor: Caso os inputs estejam corretos, o raspberry pi envia uma mensagem de "Open", a mensagem "Close" é enviada quando a caixa é fechada pela app. 
 
 * **Raspberry pi -> Android:** As mensagens enviadas do arduino para o raspberry são reencaminhadas para o smartphone, através da base de dados do firebase. O smartphone para atualizar a informaçâo em tempo real consulta o firebase.
 
